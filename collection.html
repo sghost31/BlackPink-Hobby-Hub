@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLΛƆKPIИK Hub | Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>BLΛƆKPIИK<span class="pink"> HUB</span></h1>
+                <p class="tagline">In Your Area</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="collection.html" class="active"><i class="fas fa-music"></i> Collection</a></li>
+                    <li><a href="about.html"><i class="fas fa-users"></i> About</a></li>
+                </ul>
+                <button id="darkModeToggle" class="dark-mode-btn">
+                    <i class="fas fa-moon"></i> Dark Mode
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="collection-header">
+            <div class="container">
+                <h2>BLACKPINK <span class="pink">Discography</span></h2>
+                <p>Explore their iconic albums, hit singles, and music videos. All items are dynamically rendered with JavaScript.</p>
+                
+                <div class="controls">
+                    <button id="sortDateBtn" class="btn"><i class="fas fa-sort-numeric-down"></i> Sort by Release Date</button>
+                    <button id="sortTitleBtn" class="btn"><i class="fas fa-sort-alpha-down"></i> Sort by Title</button>
+                    <button id="filterAlbumBtn" class="btn"><i class="fas fa-record-vinyl"></i> Show Albums Only</button>
+                    <button id="filterSingleBtn" class="btn"><i class="fas fa-music"></i> Show Singles Only</button>
+                    <button id="showAllBtn" class="btn"><i class="fas fa-eye"></i> Show All</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="collection-container">
+            <div class="container">
+                <div id="collectionGrid" class="collection-grid">
+                    <!-- JavaScript will dynamically populate this section -->
+                    <p class="loading">Loading BLACKPINK collection...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 BLACKPINK HUB | Created by a BLINK for BLINKs</p>
+            <p>This is a fan-made website for educational purposes.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-spotify"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

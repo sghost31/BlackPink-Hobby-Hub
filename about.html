@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLΛƆKPIИK Hub | About</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>BLΛƆKPIИK<span class="pink"> HUB</span></h1>
+                <p class="tagline">In Your Area</p>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="collection.html"><i class="fas fa-music"></i> Collection</a></li>
+                    <li><a href="about.html" class="active"><i class="fas fa-users"></i> About</a></li>
+                </ul>
+                <button id="darkModeToggle" class="dark-mode-btn">
+                    <i class="fas fa-moon"></i> Dark Mode
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-intro">
+            <div class="container">
+                <h2>About This <span class="pink">BLACKPINK Hub</span></h2>
+                <p>This website is a fan-made interactive hub dedicated to BLACKPINK, created as a final web development project. It showcases how HTML, CSS, and JavaScript can be combined to create a dynamic, responsive website.</p>
+                
+                <div class="about-cards">
+                    <div class="about-card">
+                        <i class="fas fa-code"></i>
+                        <h3>Technical Implementation</h3>
+                        <p>Built with semantic HTML5, responsive CSS with Flexbox/Grid, and dynamic JavaScript functionality including dark mode toggle, filtering, and sorting.</p>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Responsive Design</h3>
+                        <p>The site is fully responsive and works seamlessly on both desktop and mobile devices, with no horizontal scrolling on smaller screens.</p>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Dynamic Features</h3>
+                        <p>All collection items are rendered dynamically from a JavaScript array, with interactive filtering and sorting options for users.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <div class="container">
+                <h2>Join The <span class="pink">BLINK</span> Community</h2>
+                <p>Fill out the form below to join our fan community and get updates about BLACKPINK news, events, and exclusive content!</p>
+                
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bias">Your BLACKPINK Bias</label>
+                        <select id="bias" name="bias">
+                            <option value="">Select your bias...</option>
+                            <option value="jennie">Jennie</option>
+                            <option value="lisa">Lisa</option>
+                            <option value="rose">Rosé</option>
+                            <option value="jisoo">Jisoo</option>
+                            <option value="ot4">OT4 - I love them all!</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message to BLINKs</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Share your love for BLACKPINK or any suggestions for this site..."></textarea>
+                    </div>
+                    
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="newsletter" name="newsletter" checked>
+                        <label for="newsletter">Subscribe to BLACKPINK updates and news</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-submit">Join Community <i class="fas fa-heart"></i></button>
+                    <button type="reset" class="btn btn-outline">Reset Form</button>
+                </form>
+                
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </section>
+        
+        <section class="project-info">
+            <div class="container">
+                <h2>Project <span class="pink">Requirements</span> Met</h2>
+                <div class="requirements-list">
+                    <div class="requirement">
+                        <h3><i class="fas fa-check-circle"></i> Semantic HTML5</h3>
+                        <p>Used semantic tags like &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;footer&gt;</p>
+                    </div>
+                    <div class="requirement">
+                        <h3><i class="fas fa-check-circle"></i> Responsive CSS</h3>
+                        <p>Custom design with Flexbox/Grid, responsive on all devices, external CSS file</p>
+                    </div>
+                    <div class="requirement">
+                        <h3><i class="fas fa-check-circle"></i> JavaScript Functionality</h3>
+                        <p>Dynamic rendering, array of objects, loops, event listeners, dark mode toggle</p>
+                    </div>
+                    <div class="requirement">
+                        <h3><i class="fas fa-check-circle"></i> Interactive Forms</h3>
+                        <p>Contact form with multiple input types on the About page</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 BLACKPINK HUB | Created by a BLINK for BLINKs</p>
+            <p>This is a fan-made website for educational purposes.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-spotify"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
